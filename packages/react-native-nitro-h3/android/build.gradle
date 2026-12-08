@@ -21,7 +21,7 @@ apply plugin: 'org.jetbrains.kotlin.android'  // <-- compiles nitrogen's `NitroH
 
 android {
   namespace "com.margelo.nitro.h3"
-  compileSdk 36
+  compileSdk rootProject.ext.has("compileSdkVersion") ? rootProject.ext.compileSdkVersion.toInteger() : 36
 
   // follow the app's NDK, so a library build never downloads a second toolchain
   ndkVersion rootProject.ext.has("ndkVersion") ? rootProject.ext.ndkVersion : "27.1.12297006"
