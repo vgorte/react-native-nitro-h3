@@ -10,7 +10,7 @@ The package compiles the vendored H3 C sources as part of the app build, so a pr
 | iOS           | `15.1` or newer, the floor React Native `0.87.1` sets |
 | Xcode         | `16.1` or newer, the floor React Native `0.87.1` sets |
 | Android       | `minSdk 24`                    |
-| Android SDK   | `compileSdk 36`                |
+| Android SDK   | the app's `compileSdkVersion`, `36` without one |
 | Android NDK   | `27.1.12297006`                |
 | H3 C library  | `4.5.0`, vendored              |
 
