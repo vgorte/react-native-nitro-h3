@@ -1,6 +1,6 @@
 buildscript {
     ext {
-        // Pinned to the newest SDK the library also compiles against; the template's 37 is unreleased.
+        // the library follows these values, so CI builds it against exactly this SDK and NDK
         buildToolsVersion = "36.0.0"
         minSdkVersion = 24
         compileSdkVersion = 36
