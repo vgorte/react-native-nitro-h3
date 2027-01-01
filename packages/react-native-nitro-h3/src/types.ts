@@ -48,10 +48,7 @@ export type ContainmentModeValue = (typeof ContainmentMode)[keyof typeof Contain
 
 /** Names a containment mode the way h3-js's `POLYGON_TO_CELLS_FLAGS` does. */
 export type ContainmentModeName =
-  | 'containmentCenter'
-  | 'containmentFull'
-  | 'containmentOverlapping'
-  | 'containmentOverlappingBbox'
+  'containmentCenter' | 'containmentFull' | 'containmentOverlapping' | 'containmentOverlappingBbox'
 
 /**
  * Maps each h3-js containment mode name to its {@linkcode ContainmentMode} value.

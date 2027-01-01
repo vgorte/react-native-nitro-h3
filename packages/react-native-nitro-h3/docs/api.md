@@ -1289,10 +1289,7 @@ path this package exists to make fast.
 
 ```ts
 type ContainmentModeName =
-  | 'containmentCenter'
-  | 'containmentFull'
-  | 'containmentOverlapping'
-  | 'containmentOverlappingBbox'
+  'containmentCenter' | 'containmentFull' | 'containmentOverlapping' | 'containmentOverlappingBbox'
 ```
 
 Names a containment mode the way h3-js's `POLYGON_TO_CELLS_FLAGS` does.
