@@ -53,4 +53,9 @@ for pkg in packages/*; do
 done
 
 # Root: the version bump commit, the tag, the changelog and the GitHub release
-bun run release-it "$@"
+if [ "${DRY_RUN}" = true ]; then
+  # release-it tries `git push --dry-run` even in a dry run, which a read-only token cannot do
+  bun run release-it "$@" --no-git.push
+else
+  bun run release-it "$@"
+fi
