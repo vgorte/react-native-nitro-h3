@@ -87,11 +87,11 @@ jobs:
       # the root `workspaces` field and would rewire Metro to it.
       - name: Scaffold an Expo project
         working-directory: ${{ runner.temp }}
-        run: npx --yes create-expo-app@4.0.0 expoapp --template blank-typescript@sdk-57 --no-agents-md
+        run: npx --yes create-expo-app@4.0.0 expoapp --template blank-typescript@sdk-58 --no-agents-md
 
       # The documentation installs both packages with one `expo install`; here the tarball goes
       # through `npm install` because `expo install` silently drops a tarball path, writing an
-      # `undefined` key into package.json and installing nothing with exit code 0 (expo 57.0.22).
+      # `undefined` key into package.json and installing nothing with exit code 0 (expo 58.1.5).
       - name: Install the package
         working-directory: ${{ runner.temp }}/expoapp
         run: |

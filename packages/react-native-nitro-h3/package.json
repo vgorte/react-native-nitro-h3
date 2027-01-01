@@ -102,8 +102,8 @@
     "@types/react": "^19.2.0",
     "h3-js": "4.5.0",
     "nitrogen": "0.37.2",
-    "react": "19.2.8",
-    "react-native": "0.87.1",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
     "react-native-nitro-modules": "0.37.2",
     "typescript": "^6.0.3"
   }
