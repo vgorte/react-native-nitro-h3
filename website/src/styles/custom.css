@@ -712,6 +712,7 @@ html[data-has-hero] .page > .header {
   color: var(--sl-color-gray-2);
   font-size: clamp(1rem, 1.35vw, 1.25rem);
   line-height: 1.55;
+  text-wrap: balance;
 }
 
 .nh3-actions {
